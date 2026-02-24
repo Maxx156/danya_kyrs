@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo"><a href="index.html">📚 Сленг словарь</a></div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Словарь</a>
+                <a href="suggest.html">Предложить слово</a>
+                <a href="about.html">О проекте</a>
+                <a href="contacts.html">Контакты</a>
+                <div id="user-menu" class="user-menu"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Контакты</h1>
+        <div class="contacts-container">
+            <div class="contact-info">
+                <h2>Свяжитесь с нами</h2>
+                <p>Мы открыты к сотрудничеству, предложениям и просто дружескому общению. Заполните форму или напишите нам напрямую.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:slang@dict.ru">slang@dict.ru</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <a href="https://t.me/slang_dict" target="_blank">@slang_dict</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-vk"></i>
+                        <a href="https://vk.com/slang_dict" target="_blank">vk.com/slang_dict</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-twitter"></i>
+                        <a href="https://twitter.com/slang_dict" target="_blank">@slang_dict</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://t.me/slang_dict" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://vk.com/slang_dict" target="_blank"><i class="fab fa-vk"></i></a>
+                    <a href="https://twitter.com/slang_dict" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:slang@dict.ru"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h2>Напишите нам</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="contactName" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contactEmail" placeholder="Ваш Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" rows="5" placeholder="Ваше сообщение" required></textarea>
+                    </div>
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+            <div class="map-container">
+                <p>📍 Мы находимся в интернете</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Словарь сленга — живой словарь новых слов</p>
+    </footer>
+
+    <!-- Модалки -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Вход</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+        </div>
+    </div>
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <input type="text" id="regName" placeholder="Имя" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <input type="password" id="regPassword" placeholder="Пароль" required>
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

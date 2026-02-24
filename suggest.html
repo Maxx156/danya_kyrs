@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Предложить слово</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo"><a href="index.html">📚 Сленг словарь</a></div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Словарь</a>
+                <a href="suggest.html">Предложить слово</a>
+                <a href="about.html">О проекте</a>
+                <a href="contacts.html">Контакты</a>
+                <div id="user-menu" class="user-menu"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Предложить новое слово</h1>
+        <form id="suggest-form" class="suggest-form">
+            <div class="form-group">
+                <label>Слово *</label>
+                <input type="text" id="suggest-word" required>
+            </div>
+            <div class="form-group">
+                <label>Значение *</label>
+                <textarea id="suggest-meaning" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label>Пример использования</label>
+                <textarea id="suggest-example" rows="2"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Откуда вы узнали это слово?</label>
+                <input type="text" id="suggest-source">
+            </div>
+            <div class="captcha">
+                <span id="captcha-question"></span>
+                <input type="text" id="captcha" placeholder="Ответ" style="width: 80px;">
+            </div>
+            <button type="submit" class="submit-btn">Отправить на модерацию</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Словарь сленга — живой словарь новых слов</p>
+    </footer>
+
+    <!-- Модалки -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Вход</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+        </div>
+    </div>
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <input type="text" id="regName" placeholder="Имя" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <input type="password" id="regPassword" placeholder="Пароль" required>
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

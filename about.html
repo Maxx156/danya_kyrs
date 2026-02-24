@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О проекте</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo"><a href="index.html">📚 Сленг словарь</a></div>
+            <nav class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Словарь</a>
+                <a href="suggest.html">Предложить слово</a>
+                <a href="about.html">О проекте</a>
+                <a href="contacts.html">Контакты</a>
+                <div id="user-menu" class="user-menu"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="about-page">
+            <div class="about-header">
+                <h1>О проекте «Словарь сленга»</h1>
+                <p>Мы собираем и объясняем современные слова, чтобы вы всегда были в тренде. Наш словарь — живой организм, который растёт вместе с языком.</p>
+            </div>
+
+            <!-- Статистика -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <i class="fas fa-book-open"></i>
+                    <span class="stat-number" id="word-count">51</span>
+                    <span class="stat-label">слов в словаре</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-pen"></i>
+                    <span class="stat-number" id="suggest-count">127</span>
+                    <span class="stat-label">предложено</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" id="user-count">1,024</span>
+                    <span class="stat-label">активных читателей</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-smile"></i>
+                    <span class="stat-number" id="happy-count">∞</span>
+                    <span class="stat-label">понятных разговоров</span>
+                </div>
+            </div>
+
+            <!-- Особенности -->
+            <h2 style="margin-top: 2rem; color: #0f172a;">Почему мы?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-search"></i>
+                    <h3>Понятные объяснения</h3>
+                    <p>Каждое слово раскрыто простым языком, с примерами и историей происхождения.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-microphone"></i>
+                    <h3>Озвучка</h3>
+                    <p>Нажми на динамик — и услышишь, как правильно произносить слово.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Живой словарь</h3>
+                    <p>Мы добавляем новые слова каждую неделю, следим за трендами.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>Сообщество</h3>
+                    <p>Вы сами можете предлагать слова и влиять на наполнение.</p>
+                </div>
+            </div>
+
+            <!-- Команда (вымышленная) -->
+            <div class="team-section">
+                <h2>Наша команда</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fas fa-user-tie"></i></div>
+                        <h4>Алексей Кринжов</h4>
+                        <p>Основатель, главный редактор</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fas fa-user-graduate"></i></div>
+                        <h4>Мария Вайбова</h4>
+                        <p>Лингвист, исследователь сленга</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fas fa-laptop-code"></i></div>
+                        <h4>Дмитрий Пиксель</h4>
+                        <p>Разработчик, фронтенд-маг</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fas fa-paint-brush"></i></div>
+                        <h4>Елена Мемова</h4>
+                        <p>Дизайнер, иллюстратор</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Призыв к действию -->
+            <div class="cta-section">
+                <h2>Хотите дополнить словарь?</h2>
+                <p>Если вы знаете слово, которого у нас нет, или заметили ошибку — смело предлагайте!</p>
+                <div class="cta-buttons">
+                    <a href="suggest.html" class="cta-button">Предложить слово</a>
+                    <a href="contacts.html" class="cta-button outline">Написать нам</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Словарь сленга — живой словарь новых слов</p>
+    </footer>
+
+    <!-- Модалки -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Вход</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+        </div>
+    </div>
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModals()">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <input type="text" id="regName" placeholder="Имя" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <input type="password" id="regPassword" placeholder="Пароль" required>
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Небольшой скрипт для демонстрации динамической статистики (можно убрать)
+        document.addEventListener('DOMContentLoaded', () => {
+            const wordCount = document.getElementById('word-count');
+            if (wordCount) {
+                // Количество слов из базы (можно вытащить из глобальной переменной, но здесь просто демо)
+                wordCount.innerText = '51';
+            }
+        });
+    </script>
+</body>
+</html>
